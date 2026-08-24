@@ -621,10 +621,28 @@ a {
   text-align: center;
 }
 
-.mt0 {
-  margin-top: 0;
+.cityListCard {
+  display: flex;
+  gap: 16px;
+  align-items: center;
 }
 
-.mb0 {
-  margin-bottom: 0;
+.cityListCard img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+/* === President image === */
+.presidentImage {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  border-radius: var(--radius-lg);
+  flex-shrink: 0;
+  box-shadow: var(--shadow-md);
+  background: var(--color-bgLight);
+  padding: 8px;
 }
